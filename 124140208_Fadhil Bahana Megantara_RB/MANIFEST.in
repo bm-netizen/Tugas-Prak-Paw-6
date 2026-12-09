@@ -1,0 +1,2 @@
+include *.md *.ini *.cfg
+recursive-include pyramid_mahasiswa *.mako *.py
