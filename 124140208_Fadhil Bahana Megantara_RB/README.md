@@ -189,18 +189,20 @@ Contoh respons:
 
 ## Screenshot Pengujian
 
-> Ganti dengan screenshot cURL/Postman milikmu untuk semua endpoint.
+### GET list dan detail (browser)
 
-### Mahasiswa
+**Mahasiswa**
+
 ![GET list mahasiswa](screenshots/mhs_list.png)
 ![GET detail mahasiswa](screenshots/mhs_detail.png)
-![POST mahasiswa](screenshots/mhs_post.png)
-![PUT mahasiswa](screenshots/mhs_put.png)
-![DELETE mahasiswa](screenshots/mhs_delete.png)
 
-### Matakuliah
+**Matakuliah**
+
 ![GET list matakuliah](screenshots/mk_list.png)
 ![GET detail matakuliah](screenshots/mk_detail.png)
-![POST matakuliah](screenshots/mk_post.png)
-![PUT matakuliah](screenshots/mk_put.png)
-![DELETE matakuliah](screenshots/mk_delete.png)
+
+### POST, PUT, DELETE (cURL di Command Prompt)
+
+Berurutan dari atas: POST, PUT, dan DELETE untuk mahasiswa (id 3), lalu POST, PUT, dan DELETE untuk matakuliah (id 5). Semua respons `success: true`.
+
+![POST, PUT, DELETE mahasiswa dan matakuliah](screenshots/crud_curl.png)
